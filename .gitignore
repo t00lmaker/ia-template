@@ -1,0 +1,76 @@
+# ── Node / npm ────────────────────────────────────────────────
+node_modules/
+.npm/
+.pnpm-store/
+
+# ── Build (Vite / TypeScript) ─────────────────────────────────
+dist/
+dist-ssr/
+*.tsbuildinfo
+.vite/
+
+# ── Logs ──────────────────────────────────────────────────────
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# ── Ambiente / segredos ───────────────────────────────────────
+.env
+.env.*
+!.env.example        # manter template commitado
+
+# ── Go ────────────────────────────────────────────────────────
+# go.sum deve ser commitado em projetos finais; ignorar só em monorepos temporários
+# go.sum
+backend/**/dist/
+backend/**/bootstrap
+vendor/
+
+# ── Terraform ─────────────────────────────────────────────────
+**/.terraform/
+**/.terraform.lock.hcl
+*.tfstate
+*.tfstate.backup
+# tfvars têm valores reais (senhas, IDs de conta) — não commitar
+*.tfvars
+!*.tfvars.example    # manter exemplos commitados
+# backend.hcl pode ter bucket names — avaliar por projeto
+# backend.hcl
+
+# ── LocalStack / Docker ───────────────────────────────────────
+.localstack/
+local/localstack/data/
+
+# ── macOS ─────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# ── Linux ─────────────────────────────────────────────────────
+*~
+.fuse_hidden*
+.Trash-*
+
+# ── Editors ───────────────────────────────────────────────────
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.suo
+*.sw?
+*.swp
+*.swo
+*.ntvs*
+*.njsproj
+*.sln
+
+# ── Testes ────────────────────────────────────────────────────
+coverage/
+*.lcov
+playwright-report/
+test-results/

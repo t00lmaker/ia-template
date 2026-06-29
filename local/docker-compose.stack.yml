@@ -1,0 +1,13 @@
+services:
+  stackport:
+    image: portainer/portainer-ce:latest
+    ports:
+      - "9443:9443"       # UI HTTPS
+      - "9090:9000"       # UI HTTP
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+      - stackport_data:/data
+    restart: unless-stopped
+
+volumes:
+  stackport_data:
